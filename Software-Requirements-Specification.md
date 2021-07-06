@@ -25,10 +25,10 @@
 
 ###  1   Introduction	
 * [1.1purpose](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#11-purpose)	
-* 1.2  Intended Audience	
-* 1.3  Intended Use	
-* 1.4  Product Scope	
-* 1.5  Risk Definition	
+* [1.2 Intended Audience](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#12-intended-audience)	
+* [1.3 Intended Use](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#13-intended-use)	
+* [1.4 Product Scope](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#14-product-scope)	
+* [1.5 Risk Definitions](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#15-risk-definitions)
 
 
 ### 2   Overall Description	

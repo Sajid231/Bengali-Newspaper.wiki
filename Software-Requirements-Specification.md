@@ -24,7 +24,7 @@
 # Table of Contents
 
 ###  1   Introduction	
-* 1.1  Purpose	
+* [1.1purpose](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#11-purpose)	
 * 1.2  Intended Audience	
 * 1.3  Intended Use	
 * 1.4  Product Scope	

@@ -293,19 +293,19 @@ MUST: 100% of the time.
 #### Definitions, acronyms, and abbreviations are listed below:
 |Serial|Term	|Definition|
 |---|---|---|
-|2|User	|Someone who interacts with the mobile phone application|
-|3|Admin/Administrator	|System administrator who is given specific permission for managing and controlling the system|
-|4|User	|Someone who can see news|
-|5|Admin	|fsdafsadfsdf|
-|6|DEP	|Dependency|
-|7|PFR	|Primary Functional Requirements|
-|8|SFR	|Secondary Functional Requirements|
-|9|GIST	|A short description to help understanding [2]|
-|10|SCALE	|The scale of measurement used to quantify the statement [2]|
-|11|METER	|The process or device used to measure using the SCALE [2]|
-|12|MUST	|The minimum level required to avoid failure [2]|
-|13|PLAN	|The level at which success can be claimed [2]|
-|14|WISH	|A desirable level of achievement [2]|
+|1|User	|Someone who interacts with the mobile phone application|
+|2|Admin/Administrator	|System administrator who is given specific permission for managing and controlling the system|
+|3|User	|Someone who can see news|
+|4|Admin	|fsdafsadfsdf|
+|5|DEP	|Dependency|
+|6|PFR	|Primary Functional Requirements|
+|7|SFR	|Secondary Functional Requirements|
+|8|GIST	|A short description to help understanding [2]|
+|9|SCALE	|The scale of measurement used to quantify the statement [2]|
+|10|METER	|The process or device used to measure using the SCALE [2]|
+|11|MUST	|The minimum level required to avoid failure [2]|
+|12|PLAN	|The level at which success can be claimed [2]|
+|13|WISH	|A desirable level of achievement [2]|
 
 * API: Application Protocol Interface. This is the part of a program that lets other programs or services interact with the data in the former and vice versa.
 * Framework: It is like the base of a program that provides generic functionality but can be custom built for specific purposes

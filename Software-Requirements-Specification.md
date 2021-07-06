@@ -264,10 +264,10 @@ SCALE: If the system loses the connection to the Internet or missing any sensor,
 METER: Measurements obtained from 1000 hours of usage during testing.
 MUST: 100% of the time.
 
-**Safety Requirements**
+**Safety Requirements:**<br>
 To ensure no data is lost in case the user decides to change devices or if the user's device is extensively damaged all data will be stored in Google cloud storages. This will allow safe storage and easy accessibility from anywhere.
 
-**Security Requirements**<br>
+**Security Requirements:**<br>
 The System shall not disclose any personal information about the users. The Application shall not grant access to an unauthorized user and the Application shall not communicate with any other devices or servers while in use by the user.
 In addition to that users must refrain from uploading any sensitive information such as credit card info, id or any personal information that is not required.
 

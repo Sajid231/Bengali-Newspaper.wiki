@@ -289,7 +289,8 @@ MUST: 100% of the time.
 
 
 
-#4. Appendix A: Glossary
+# 4.  Appendix
+### Glossary
 #### Definitions, acronyms, and abbreviations are listed below:
 |Serial|Term	|Definition|
 |---|---|---|

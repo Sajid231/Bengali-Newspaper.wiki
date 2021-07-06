@@ -291,25 +291,26 @@ MUST: 100% of the time.
 
 #4. Appendix A: Glossary
 #### Definitions, acronyms, and abbreviations are listed below:
-|Term	|Definition|
-|---|---|
-|User	|Someone who interacts with the mobile phone application|
-|Admin/Administrator	|System administrator who is given specific permission for managing and controlling the system|
-|User	|Someone who can see news|
-|Admin	|fsdafsadfsdf|
-|DEP	|Dependency|
-|PFR	|Primary Functional Requirements|
-|SFR	|Secondary Functional Requirements|
-|GIST	|A short description to help understanding [2]|
-|SCALE	|The scale of measurement used to quantify the statement [2]|
-|METER	|The process or device used to measure using the SCALE [2]|
-|MUST	|The minimum level required to avoid failure [2]|
-|PLAN	|The level at which success can be claimed [2]|
-|WISH	|A desirable level of achievement [2]|
-•	API: Application Protocol Interface. This is the part of a program that lets other programs or services interact with the data in the former and vice versa.
-•	Framework: It is like the base of a program that provides generic functionality but can be custom built for specific purposes
-•	Backend: The part of an app service that works behind the scenes away from the user's device, usually in the cloud (server computer owned by the company)
-•	Proprietary: Owned by that particular company/person etc.
+|Serial|Term	|Definition|
+|1|---|---|
+|2|User	|Someone who interacts with the mobile phone application|
+|3|Admin/Administrator	|System administrator who is given specific permission for managing and controlling the system|
+|4|User	|Someone who can see news|
+|5|Admin	|fsdafsadfsdf|
+|6|DEP	|Dependency|
+|7|PFR	|Primary Functional Requirements|
+|8|SFR	|Secondary Functional Requirements|
+|9|GIST	|A short description to help understanding [2]|
+|10|SCALE	|The scale of measurement used to quantify the statement [2]|
+|11|METER	|The process or device used to measure using the SCALE [2]|
+|12|MUST	|The minimum level required to avoid failure [2]|
+|13|PLAN	|The level at which success can be claimed [2]|
+|14|WISH	|A desirable level of achievement [2]|
+
+* API: Application Protocol Interface. This is the part of a program that lets other programs or services interact with the data in the former and vice versa.
+* Framework: It is like the base of a program that provides generic functionality but can be custom built for specific purposes
+* Backend: The part of an app service that works behind the scenes away from the user's device, usually in the cloud (server computer owned by the company)
+* Proprietary: Owned by that particular company/person etc.
 
 
 

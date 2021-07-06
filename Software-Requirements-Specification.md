@@ -41,13 +41,13 @@
 
 ### 3   External Interface Requirements	
 * 3.1  Functional Requirements
-** 3.1.1 Register
-** 3.1.2 Login
-** 3.1.3 Voice Search
-** 3.1.4 Listen to Audio
-** 3.1.5 Check News Source
-** 3.1.6 Logout	
-** 3.2  Non Functional Requirements	
+     * 3.1.1 Register
+     * 3.1.2 Login
+     * 3.1.3 Voice Search
+     * 3.1.4 Listen to Audio
+     * 3.1.5 Check News Source
+     * 3.1.6 Logout	
+     * 3.2  Non Functional Requirements	
 
 ### Appendices 	
 * 4  A  Glossary	

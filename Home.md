@@ -8,4 +8,5 @@ Welcome to the CSE327.5 wiki!
 
 # pages
 * [SRS](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification)
-* Meeting Minutes
+* [Meeting Agenda](https://github.com/Sajid231/Bengali-Newspaper/wiki/All-Meeting-Agenda)
+* [Meeting Minutes](https://github.com/Sajid231/Bengali-Newspaper/wiki/All-Meeting-Minutes)

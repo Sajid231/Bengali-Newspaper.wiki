@@ -288,7 +288,7 @@ SCALE: If a user wants to create an account and the desired user name is occupie
 METER: Measurements obtained on 1000 hours of usage during testing.
 MUST: 100% of the time.
 
-
+# Chapter 4
 
 # 4.  Appendix
 ### Glossary

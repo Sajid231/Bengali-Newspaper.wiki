@@ -75,6 +75,7 @@ The purpose of this software is to make the smartphones and internet more access
  
 We are creating a software that will try to help people by bringing news from trusted sources. There is no risk in our software as it will work as a third party between the news source and the user.
  
+
 # Chapter 2
 
 
@@ -87,34 +88,37 @@ The software will be mainly focused onto the user, user will be able to use the 
 
 ### 2.2   User Needs
 
-•	Provides news from different trusted newspaper sources. 
-•	Users can listen to any news.
-•	Users can search news using their voices.
-•	Users can check the source of the news.
-•	Users can visit the official link of the news if they want.
-•	Users can stop and switch to any other news.
+* Provides news from different trusted newspaper sources. 
+* Users can listen to any news.
+* Users can search news using their voices.
+* Users can check the source of the news.
+* Users can visit the official link of the news if they want.
+* Users can stop and switch to any other news.
 
 ### 2.3   Operating Environments
 
-The operating environment of Bengali Newspaper is listed as follows:
-•	Distributed Database
-•	Client/Server System
-•	Operating System: Any system that supports a modern web browser
-•	Database Configuration: SQLite3
-•	Platform: Any Platfrom
+The operating environment of **Bengali Newspaper** is listed as follows:
+* Distributed Database
+* Client/Server System
+* Operating System: Any system that supports a modern web browser
+* Database Configuration: SQLite3
+* Platform: Any Platform
 
 ### 2.4   Constraints
 
-•	There might be an issue with the newspaper website as they block scraping crawler mistakenly.
-•	The system shall be available for 99.99% of the time.
-•	The Software is fully web crawling dependent.
+* There might be an issue with the newspaper website as they block scraping crawler mistakenly.
+* The system shall be available for 99.99% of the time.
+* The Software is fully web crawling dependent.
 
 ### 2.5   Assumptions
-•	User must reliable internet connection. 
-•	User knows how to operate web application
-•	User will use the software from a noise free environment.
+
+* User must reliable internet connection. 
+* User knows how to operate web application
+* User will use the software from a noise free environment.
  
+
 # Chapter 3
+
 
 ## 3. External Interface Requirements 
 
@@ -122,75 +126,82 @@ The operating environment of Bengali Newspaper is listed as follows:
 ### 3.1 Functional Requirements
 
 #### 3.1.1 Register
-Stimulus/ Response Sequences
+
+**Stimulus/ Response Sequences**
 The following expanded use case shows the response sequences between the actor actions and the system responses.
-•	Use Case Name: Register
-•	Actor: User
-•	Type: Primary
-•	Overview: Register / Create new account in the website.
+* Use Case Name: Register
+* Actor: User
+* Type: Primary
+* Overview: Register / Create new account in the website.
 
 Exception:
-1) The user fill unformatted information
-2) Server is down so form did not reach to database server
+1. The user fill unformatted information
+2. Server is down so form did not reach to database server
 	
-	#### 3.1.2 Login
-Stimulus/ Response Sequences
+#### 3.1.2 Login
+
+**Stimulus/ Response Sequences**
 The following expanded use case shows the response sequences between the actor actions and the system responses.
-•	Use Case Name: Login
-•	Actor: User
-•	Type: Secondary
-•	Overview: Allows user to log in to the website to access the synced bookmarks
+* Use Case Name: Login
+* Actor: User
+* Type: Secondary
+* Overview: Allows user to log in to the website to access the synced bookmarks
 
 Exception:
-1) The user will unformatted information
-2) Server is down so form did not reach to database server
+1. The user will unformatted information
+2. Server is down so form did not reach to database server
 
 #### 3.1.3 Voice Search
-Stimulus/ Response Sequences
+
+**Stimulus/ Response Sequences**
 The following expanded use case shows the response sequences between the actor actions and the system responses.
-•	Use Case Name: Voice Search
-•	Actor: User
-•	Type: Primary
-•	Overview: Allows user to search their deisred news via voice
+* Use Case Name: Voice Search
+* Actor: User
+* Type: Primary
+* Overview: Allows user to search their desired news via voice
 
 Exception:
-1) User is not connected to the internet so system won’t be able to connect to the API
-2) User is not speaking native Bangla / English which our targeted API won’t recognize
-3) User is not speaking anything related to news so no match will come
+1. User is not connected to the internet so system won’t be able to connect to the API
+2. User is not speaking native Bangla / English which our targeted API won’t recognize
+3. User is not speaking anything related to news so no match will come
+
 #### 3.1.4 Listen to Audio
+
 Stimulus/ Response Sequences
 The following expanded use case shows the response sequences between the actor actions and the system responses.
-•	Use Case Name: Listen to Audio
-•	Actor: User
-•	Type: Primary
-•	Overview: Allows user to listen to news article
+* Use Case Name: Listen to Audio
+* Actor: User
+* Type: Primary
+* Overview: Allows user to listen to news article
 
 Exception:
-1) User is not connected to the internet so system cannot contact the API
+1. User is not connected to the internet so system cannot contact the API
 
 #### 3.1.5 Check News Source
-Stimulus/ Response Sequences
+
+**Stimulus/ Response Sequences**
 The following expanded use case shows the response sequences between the actor actions and the system responses.
-•	Use Case Name: Check Source
-•	Actor: User
-•	Type: Primary
-•	Overview: Allows user to check the source of news article
+* Use Case Name: Check Source
+* Actor: User
+* Type: Primary
+* Overview: Allows user to check the source of news article
 
 Exception:
-1) System cannot connect to the database
-2) User has no internet connection to receive the response
+1. System cannot connect to the database
+1. User has no internet connection to receive the response
 
 #### 3.1.6 Logout
-Stimulus/ Response Sequences
+
+**Stimulus/ Response Sequences**
 The following expanded use case shows the response sequences between the actor actions and the system responses.
-•	Use Case Name: Logout
-•	Actor: User
-•	Type: Secondary
-•	Overview: Allows user to logout
+* Use Case Name: Logout
+* Actor: User
+* Type: Secondary
+* Overview: Allows user to logout
 
 ## Exception :
-1) Server is down so system cannot remove bookmarks
-2) If there is no internet connection user cannot log out successfully
+1. Server is down so system cannot remove bookmarks
+2. If there is no internet connection user cannot log out successfully
 
 
 

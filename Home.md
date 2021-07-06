@@ -7,5 +7,5 @@ Welcome to the CSE327.5 wiki!
 1. Emanul Haque Rafi 1611149042
 
 # pages
-* [SRS](https://github.com/Sajid231/Bengali-Newspaper/wiki/_new)
+* [SRS](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification)
 * Meeting Minutes

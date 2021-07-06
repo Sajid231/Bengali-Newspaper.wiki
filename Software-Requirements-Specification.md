@@ -1,5 +1,7 @@
-# SRS:
-A software requirements specification (SRS) is a detailed description of a software system to be developed with its functional and non-functional requirements. The SRS is developed based the agreement between customer and contractors. It may include the use cases of how user is going to interact with software system.
+Software Requirements Specification
+For 
+Bengali Newspaper
+Prepared by
 
 ### Prepared By-
 ```
@@ -14,10 +16,42 @@ A software requirements specification (SRS) is a detailed description of a softw
 
 
 North South University
+Software Engineering (Cse-327.4)
 
-Software Engineering (CSE - 327.4)
+Submission Date:
+07 July, 2021
 
-06 July 2021
+
+Table of Contents
+
+###  1   Introduction	
+* 1.1  Purpose	
+* 1.2  Intended Audience	
+* 1.3  Intended Use	
+* 1.4  Product Scope	
+* 1.5  Risk Definition	
+
+
+### 2   Overall Description	
+* 2.1  User Classes and Characteristics	
+* 2.2 User Needs	
+* 2.3  Operating Environments	
+
+
+### 3   External Interface Requirements	
+* 3.1  Functional Requirements	
+* 3.2  Non Functional Requirements	
+
+### Appendices 	
+* 4  A  Glossary	
+
+
+# SRS:
+A software requirements specification (SRS) is a detailed description of a software system to be developed with its functional and non-functional requirements. The SRS is developed based the agreement between customer and contractors. It may include the use cases of how user is going to interact with software system.
+
+
+
+
 
 
 

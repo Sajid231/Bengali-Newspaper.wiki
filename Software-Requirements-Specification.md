@@ -47,10 +47,13 @@
      * 3.1.4 Listen to Audio
      * 3.1.5 Check News Source
      * 3.1.6 Logout	
-     * 3.2  Non Functional Requirements	
-
-### Appendices 	
-* 4  A  Glossary	
+* 3.2  Non Functional Requirements
+     * 3.2.1 Prominent search feature
+     * 3.2.2 Usage of the Google API
+     * 3.2.3 Response time
+     * 3.2.4 System dependability
+     * 3.2.5 Communication Security
+     * 3.2.6 User Account Security
 
 
 ## SRS:
@@ -221,9 +224,69 @@ The following expanded use case shows the response sequences between the actor a
 * Type: Secondary
 * Overview: Allows user to logout
 
-## Exception :
+Exception :
 1. Server is down so system cannot remove bookmarks
 2. If there is no internet connection user cannot log out successfully
+
+### 3.2 Non Functional Requirements
+
+**Performance Requirements**
+Any Interface between a user and software shall have reasonable response time based on Intranet connection
+
+
+#### 3.2.1 Prominent search feature
+TITLE: Prominent search feature
+OVERVIEW: The search feature should be prominent and easy to find for the user.
+PURPOSE: In order to find the search feature easily for a user.
+DEP: none
+
+
+#### 3.2.2 Usage of the Google API
+TITLE: Usage of the API
+OVERVIEW: Using Google Text to speech and Speech to text API's
+PURPOSE: To convert the user voice into text and use the text for search, and also using Speech to text for listening the news article
+DEP: none
+
+
+#### 3.2.3 Response time
+TAG: Response Time
+GIST: The fastness of the search
+SCALE: The response time of a search
+METER: Measurements obtained from 1000 searches during testing.
+MUST: No more than 2 seconds 100% of the time.
+WISH: No more than 1 second 100% of the time.
+
+
+#### 3.2.4 System dependability
+TAG: System Dependability
+GIST: The fault tolerance of the system.
+SCALE: If the system loses the connection to the Internet or missing any sensor, the user should be informed.
+METER: Measurements obtained from 1000 hours of usage during testing.
+MUST: 100% of the time.
+
+**Safety Requirements**
+To ensure no data is lost in case the user decides to change devices or if the user's device is extensively damaged all data will be stored in Google cloud storages. This will allow safe storage and easy accessibility from anywhere.
+
+**Security Requirements**
+The System shall not disclose any personal information about the users. The Application shall not grant access to an unauthorized user and the Application shall not communicate with any other devices or servers while in use by the user.
+In addition to that users must refrain from uploading any sensitive information such as credit card info, id or any personal information that is not required.
+
+
+#### 3.2.5 Communication Security
+TAG: Communication Security
+GIST: Security of the communication between the system and server.
+SCALE: The messages should be encrypted for log-in communications, so others cannot get user-name and password from those messages.
+METER: Attempts to get user-name and password through obtained messages on 1000 log-in session during testing.
+MUST: 100% of the Communication Messages in the communication of a log-in session should be encrypted.
+Communication Messages: Defined: Every exchanged of information between client and server.
+
+#### 3.2.6 User Account Security
+TAG: User Create Account Security
+GIST: The security of creating account for users of the system.
+SCALE: If a user wants to create an account and the desired user name is occupied, the user should be asked to choose a different user name.
+METER: Measurements obtained on 1000 hours of usage during testing.
+MUST: 100% of the time.
+
 
 
 

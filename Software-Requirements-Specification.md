@@ -59,17 +59,21 @@ A software requirements specification (SRS) is a detailed description of a softw
 
 Purpose of Software Requirements Specification (SRS) is to describe the specification and description of our project “Bengali Newspaper”. This Software Requirements Specification illustrates, in clear terms, the system's primary uses and required functionality so that the clients and other developers can easily understand what we did and how to change anything if it is required.
 
+
 ### 1.2	 Intended Audience
 
 The intended audience of this document would be Clients, Developers and Project Manager who will evaluate the project. As such, this document was written in plain English with little to no technical terminology so that anyone interested in the “Bengali Newspaper” project can easily read this SRS. This document contains who this application is for, how and where it will run and what it can do. It is recommended that the SRS be read sequentially according to the index given previously.
+
 
 ### 1.3	 Intended Use
 
 The SRS contains this software’s description, requirements ans other functional and non-functional requirements. Readers are requested to read SRS documents in the given sequence. 
 
+
 ### 1.4	 Product Scope
  
 The purpose of this software is to make the smartphones and internet more accessible to the old people who are interested to read the newspaper but face problems browsing the internet, often have visionary problems. The objective of the application is to bring news from the trusted sources very easily to the user so that the users don't have to take the trouble to search up these news. No such application is yet on the market for competition.
+
 
 ### 1.5	 Risk Definitions
  
@@ -86,6 +90,7 @@ We are creating a software that will try to help people by bringing news from tr
 
 The software will be mainly focused onto the user, user will be able to use the software with or without signing in. The admins job is preliminary straight forward, they can update the scripts when ever the newspapers upgrade their style format and due to the security issues the admins won’t be able to access the data of the users. Users will be able to use the voice search command to search for their desired news and listen or read it as they want.
 
+
 ### 2.2   User Needs
 
 * Provides news from different trusted newspaper sources. 
@@ -94,6 +99,7 @@ The software will be mainly focused onto the user, user will be able to use the 
 * Users can check the source of the news.
 * Users can visit the official link of the news if they want.
 * Users can stop and switch to any other news.
+
 
 ### 2.3   Operating Environments
 
@@ -104,11 +110,13 @@ The operating environment of **Bengali Newspaper** is listed as follows:
 * Database Configuration: SQLite3
 * Platform: Any Platform
 
+
 ### 2.4   Constraints
 
 * There might be an issue with the newspaper website as they block scraping crawler mistakenly.
 * The system shall be available for 99.99% of the time.
 * The Software is fully web crawling dependent.
+
 
 ### 2.5   Assumptions
 
@@ -125,6 +133,7 @@ The operating environment of **Bengali Newspaper** is listed as follows:
 
 ### 3.1 Functional Requirements
 
+
 #### 3.1.1 Register
 
 **Stimulus/ Response Sequences**
@@ -137,6 +146,7 @@ The following expanded use case shows the response sequences between the actor a
 Exception:
 1. The user fill unformatted information
 2. Server is down so form did not reach to database server
+
 	
 #### 3.1.2 Login
 
@@ -150,6 +160,7 @@ The following expanded use case shows the response sequences between the actor a
 Exception:
 1. The user will unformatted information
 2. Server is down so form did not reach to database server
+
 
 #### 3.1.3 Voice Search
 
@@ -165,6 +176,7 @@ Exception:
 2. User is not speaking native Bangla / English which our targeted API won’t recognize
 3. User is not speaking anything related to news so no match will come
 
+
 #### 3.1.4 Listen to Audio
 
 Stimulus/ Response Sequences
@@ -176,6 +188,7 @@ The following expanded use case shows the response sequences between the actor a
 
 Exception:
 1. User is not connected to the internet so system cannot contact the API
+
 
 #### 3.1.5 Check News Source
 
@@ -189,6 +202,7 @@ The following expanded use case shows the response sequences between the actor a
 Exception:
 1. System cannot connect to the database
 1. User has no internet connection to receive the response
+
 
 #### 3.1.6 Logout
 

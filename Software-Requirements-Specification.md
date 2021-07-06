@@ -54,6 +54,7 @@
      * [3.2.4 System dependability](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#324-system-dependability)
      * [3.2.5 Communication Security](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#325-communication-security)
      * [3.2.6 User Account Security](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#326-user-account-security)
+### [3   4. Appendix	](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#4--appendix)
 
 
 ## SRS:

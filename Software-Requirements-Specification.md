@@ -23,7 +23,7 @@
 
 # Table of Contents
 
-###  1   Introduction	
+###  [1   Introduction](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#chapter-1)
 * [1.1purpose](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#11-purpose)	
 * [1.2 Intended Audience](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#12-intended-audience)	
 * [1.3 Intended Use](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#13-intended-use)	
@@ -31,10 +31,12 @@
 * [1.5 Risk Definitions](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#15-risk-definitions)
 
 
-### 2   Overall Description	
-* 2.1  User Classes and Characteristics	
-* 2.2 User Needs	
-* 2.3  Operating Environments	
+### [2   Overall Description](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#chapter-2)	
+* [2.1  User Classes and Characteristics	](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#21---user-classes-and-characteristics)
+* [2.2 User Needs](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#22---user-needs)
+* [2.3  Operating Environments	](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#23---operating-environments)
+* [2.4 Constraints](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#24---constraints)	
+* [2.5 Assumptions](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#25---assumptions)	
 
 
 ### 3   External Interface Requirements	

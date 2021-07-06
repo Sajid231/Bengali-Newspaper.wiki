@@ -292,7 +292,7 @@ MUST: 100% of the time.
 #4. Appendix A: Glossary
 #### Definitions, acronyms, and abbreviations are listed below:
 |Serial|Term	|Definition|
-|1|---|---|
+|---|---|---|
 |2|User	|Someone who interacts with the mobile phone application|
 |3|Admin/Administrator	|System administrator who is given specific permission for managing and controlling the system|
 |4|User	|Someone who can see news|

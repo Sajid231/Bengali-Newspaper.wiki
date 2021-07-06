@@ -39,21 +39,21 @@
 * [2.5 Assumptions](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#25---assumptions)	
 
 
-### 3   External Interface Requirements	
-* 3.1  Functional Requirements
-     * 3.1.1 Register
-     * 3.1.2 Login
-     * 3.1.3 Voice Search
-     * 3.1.4 Listen to Audio
-     * 3.1.5 Check News Source
-     * 3.1.6 Logout	
-* 3.2  Non Functional Requirements
-     * 3.2.1 Prominent search feature
-     * 3.2.2 Usage of the Google API
-     * 3.2.3 Response time
-     * 3.2.4 System dependability
-     * 3.2.5 Communication Security
-     * 3.2.6 User Account Security
+### [3   External Interface Requirements	](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#chapter-3)
+* [3.1  Functional Requirements](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#31-functional-requirements)
+     * [3.1.1 Register](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#311-register)
+     * [3.1.2 Login](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#312-login)
+     * [3.1.3 Voice Search](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#313-voice-search)
+     * [3.1.4 Listen to Audio](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#314-listen-to-audio)
+     * [3.1.5 Check News Source](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#315-check-news-source)
+     * [3.1.6 Logout](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#316-logout)	
+* [3.2  Non Functional Requirements](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#32-non-functional-requirements)
+     * [3.2.1 Prominent search feature](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#321-prominent-search-feature)
+     * [3.2.2 Usage of the Google API](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#322-usage-of-the-google-api)
+     * [3.2.3 Response time](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#323-response-time)
+     * [3.2.4 System dependability](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#324-system-dependability)
+     * [3.2.5 Communication Security](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#325-communication-security)
+     * [3.2.6 User Account Security](https://github.com/Sajid231/Bengali-Newspaper/wiki/Software-Requirements-Specification#326-user-account-security)
 
 
 ## SRS:
@@ -264,10 +264,10 @@ SCALE: If the system loses the connection to the Internet or missing any sensor,
 METER: Measurements obtained from 1000 hours of usage during testing.
 MUST: 100% of the time.
 
-**Safety Requirements**
+**Safety Requirements: **
 To ensure no data is lost in case the user decides to change devices or if the user's device is extensively damaged all data will be stored in Google cloud storages. This will allow safe storage and easy accessibility from anywhere.
 
-**Security Requirements**
+**Security Requirements: **
 The System shall not disclose any personal information about the users. The Application shall not grant access to an unauthorized user and the Application shall not communicate with any other devices or servers while in use by the user.
 In addition to that users must refrain from uploading any sensitive information such as credit card info, id or any personal information that is not required.
 

@@ -314,6 +314,8 @@ MUST: 100% of the time.
 * Backend: The part of an app service that works behind the scenes away from the user's device, usually in the cloud (server computer owned by the company)
 * Proprietary: Owned by that particular company/person etc.
 
+[SRS PDF version](https://github.com/Sajid231/Bengali-Newspaper/blob/SRS-(softwere-requerment-specification)/Documentation/SRS%20(softwere%20requerment%20specification)/Final%20and%20marge-SRS-CSE-327.pdf)
+
 
 
 

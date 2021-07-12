@@ -1,4 +1,4 @@
-Welcome to the CSE327.5 wiki!
+Welcome to the CSE327.4 wiki!
 
 # Contributors
 

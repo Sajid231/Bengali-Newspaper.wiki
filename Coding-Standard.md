@@ -53,4 +53,4 @@ Each line of a block comment starts with a # and a single space (unless it is in
 Paragraphs inside a block comment are separated by a line containing a single #.
 
 ### Example of Case Type
- ![Example of Case Type](https://ibb.co/ncb68vb)
+ [gfj.jpg](https://postimg.cc/hQJfB4H2)

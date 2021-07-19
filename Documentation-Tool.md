@@ -39,9 +39,13 @@ Sphinx, written by Georg Brandl and licensed under the BSD license, was original
 
 ## Installation Process:
 You can install Sphinx from PyPI with pip:
+
 $ pip install sphinx
+
 Or install it with Anaconda:
+
 $ conda install sphinx
+
 Link on Installation Process: [Install Sphinx](https://youtu.be/8mDDEStuBes)
 
 ## Using Sphinx:
@@ -57,6 +61,8 @@ HTML Documentation:
 You can know more about sphinx: [Quick Sphinx Tutorial](https://quick-sphinx-tutorial.readthedocs.io/en/latest/index.html)
 
 More Useful Links:
+
 [About Sphinx](http://www.sphinxsearch.com/about/sphinx/)
+
 [Document Project Using Sphinx](https://medium.com/@richdayandnight/a-simple-tutorial-on-how-to-document-your-python-project-using-sphinx-and-rinohtype-177c22a15b5b)
 

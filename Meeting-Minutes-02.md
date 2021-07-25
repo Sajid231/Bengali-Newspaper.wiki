@@ -1,8 +1,7 @@
 #### Date: 24TH July 2021
 #### Media: via Google Meet
-#### Start Time: 08.00PM
-#### End Time: 08.45PM
-
+#### Start Time:10.00PM
+#### End   Time:10.45PM
 #### Attendees:
 |Serial|Name|initial|ID   |Attendees   |
 |---|---|---|---|---|

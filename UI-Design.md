@@ -1,0 +1,1 @@
+![UIDESIGN1](https://github.com/Sajid231/Bengali-Newspaper/blob/main/Documentation/UIDesign%20(1).png)

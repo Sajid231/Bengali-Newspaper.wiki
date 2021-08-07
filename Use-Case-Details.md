@@ -17,6 +17,9 @@ Postcondition:
 1. Successful: User can be able to login in the site.
 2. Unsuccessful: Stays in same page.
 
+
+***
+
 ### Title: Login
 ### Actor: User
 
@@ -55,6 +58,9 @@ Postcondition:
 2.	Unsuccessful: Stays in same page.
 
 
+***
+
+
 ### Title: Dashboard
 ### Actor: User
 
@@ -70,6 +76,10 @@ Precondition:
 Postcondition:
 1.	Successful: User will be shown the dashboard page.
 2.	Unsuccessful: Same page will be redirected.
+
+
+
+***
 
 
 
@@ -91,6 +101,12 @@ Postcondition:
 1.	Successful: User will be able listen the specific news.
 2.	Unsuccessful: Stays in same page.
 
+
+
+***
+
+
+
 ### Title: Check News Source and Time
 ### Actor: User
 
@@ -111,6 +127,10 @@ Postcondition:
 
 
 
+***
+
+
+
 ### Title: Reset Password
 ### Actor: User
 
@@ -127,6 +147,13 @@ Precondition:
 Postcondition:
 1.	Successful: User will be given a link to reset their password.
 2.	Unsuccessful: Stays in same page and ask user to input the email again.
+
+
+
+
+***
+
+
 
 ### Title: Logout
 ### Actor: User

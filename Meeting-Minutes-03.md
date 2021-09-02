@@ -1,7 +1,7 @@
-#### Date: 24TH July 2021
+#### Date: 29 Aug 2021
 #### Media: via Google Meet
-#### Start Time:10.00PM
-#### End   Time:10.45PM
+#### Start Time:07.00 PM
+#### End   Time:07.45PM
 #### Attendees:
 |Serial|Name|initial|ID   |Attendees   |
 |---|---|---|---|---|
@@ -12,24 +12,22 @@
 
 
 ### Decisions
-* Python standard format for coding will be used as Coding standard for the project. (Sample format is uploaded in slack and GitHub Wiki.)
-* Documentation tool “Sphinx” is selected for the project.
+* Django's unit tests use a Python standard library module named "unittest". So, the unit testing tool "unittest" is selected for the project.
 
 
 
 ### Actions
-* Complete Use case diagram.
-* Complete Use case details.
-* Complete UI draft for each function.
+* Complete coding for each function.
 
 
 
 |Action|Allocated team member(s)|Deadline|
 |---|---|---|
-|Use case diagram|RBP, FRS|27/07/2021|
-|Use case details|ZBA,RKB|27/07/2021|
-|Create a Draft UI Design for "Sign Up" Use Case|RBP|27/07/2021|
-|Create a Draft UI Design for "Login" Use Case|ZBA|27/07/2021|
-|Create a Draft UI Design for "Voice Search" Use Case|ZBA|27/07/2021|
-|Create a Draft UI Design for "Dashboard" Use Case|RKB|27/07/2021|
-|Create a Draft UI Design for "Listening News" Use Case|FRS|27/07/2021|
+|Coding for "Sign Up" function|FRS|27/07/2021|
+|Coding for "Login" function|FRS|27/07/2021|
+|Coding for "Voice Search" function|RBP|27/07/2021|
+|Coding for "Dashboard" function|RBP|27/07/2021|
+|Coding for "Listening News" function|ZBA|27/07/2021|
+|Coding for "Source and Date-time" function|ZBA|27/07/2021|
+|Coding for "Password Reset" function|RKK|27/07/2021|
+|Coding for "Logout" function|RKK|27/07/2021|

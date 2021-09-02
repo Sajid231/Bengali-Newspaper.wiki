@@ -23,11 +23,11 @@
 
 |Action|Allocated team member(s)|Deadline|
 |---|---|---|
-|Coding for "Sign Up" function|FRS|27/07/2021|
-|Coding for "Login" function|FRS|27/07/2021|
-|Coding for "Voice Search" function|RBP|27/07/2021|
-|Coding for "Dashboard" function|RBP|27/07/2021|
-|Coding for "Listening News" function|ZBA|27/07/2021|
-|Coding for "Source and Date-time" function|ZBA|27/07/2021|
-|Coding for "Password Reset" function|RKK|27/07/2021|
-|Coding for "Logout" function|RKK|27/07/2021|
+|Coding for "Sign Up" function|FRS|24/07/2021|
+|Coding for "Login" function|FRS|24/07/2021|
+|Coding for "Voice Search" function|RBP|24/07/2021|
+|Coding for "Dashboard" function|RBP|24/07/2021|
+|Coding for "Listening News" function|ZBA|24/07/2021|
+|Coding for "Source and Date-time" function|ZBA|24/07/2021|
+|Coding for "Password Reset" function|RKK|24/07/2021|
+|Coding for "Logout" function|RKK|24/07/2021|

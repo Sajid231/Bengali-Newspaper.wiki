@@ -1,19 +1,15 @@
 # Meeting Agenda
-* Date: 7th July 2021
+* Date: 29 Aug 2021
 * Media: via google meet
 * Time: 10.00PM
 
-# Reminders 
-* The next 5-6 weeks, we are going to work on our project.
-* Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+# Information Updates/Reminders
+* In the next weeks, we are going to work on building the web based application.
 
 
 # Decisions Needed
-* Decision about the programming language that the team will use in the project.
-* Decision about the frameworks and the tools (for implementation purposes) that the team will use in the project.
+* Decision about the Unit Testing Tool that the team will be using the project.
 
 
 # General Items 
-* Need GitHub wiki pages to document project details.
-* Allocate two team members to check coding standards. They should come up with at-least 1 coding standards.
-* Allocate two team members to check documentation tool. They should come up with 2 tools with details of how to use the tool for documentation of source code.
+* Each member should start working on coding for selected functions

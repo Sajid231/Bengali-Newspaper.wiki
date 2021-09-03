@@ -1,7 +1,7 @@
-#### Date: 29 Aug 2021
+#### Date: 01 Sep 2021
 #### Media: via Google Meet
-#### Start Time:07.00 PM
-#### End   Time:07.45PM
+#### Start Time:10.00PM
+#### End   Time:10.45PM
 #### Attendees:
 |Serial|Name|initial|ID   |Attendees   |
 |---|---|---|---|---|
@@ -23,11 +23,11 @@
 
 |Action|Allocated team member(s)|Deadline|
 |---|---|---|
-|Coding for "Sign Up" function|FRS|24/07/2021|
-|Coding for "Login" function|FRS|24/07/2021|
-|Coding for "Voice Search" function|RBP|24/07/2021|
-|Coding for "Dashboard" function|RBP|24/07/2021|
-|Coding for "Listening News" function|ZBA|24/07/2021|
-|Coding for "Source and Date-time" function|ZBA|24/07/2021|
-|Coding for "Password Reset" function|RKK|24/07/2021|
-|Coding for "Logout" function|RKK|24/07/2021|
+|Coding for "Sign Up" function|FRS|03/09/2021|
+|Coding for "Login" function|FRS|03/09/2021|
+|Coding for "Voice Search" function|RBP|03/09/2021|
+|Coding for "Dashboard" function|RBP|03/09/2021|
+|Coding for "Listening News" function|ZBA|03/09/2021|
+|Coding for "Source and Date-time" function|ZBA|03/09/2021|
+|Coding for "Password Reset" function|RKK|03/09/2021|
+|Coding for "Logout" function|RKK|03/09/2021|
